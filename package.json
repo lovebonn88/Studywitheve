@@ -1,0 +1,10 @@
+{
+  "name": "little-owl-word-adventure",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Little Owl's Word Adventure with Netlify Identity + Netlify Blobs cloud sync",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
